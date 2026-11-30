@@ -76,7 +76,7 @@ y="172"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:48 UTC
+2026-11-30 05:03 UTC
 </text>
 
 <text
@@ -86,7 +86,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
@@ -95,7 +95,7 @@ y="193"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Survey the frontend port before starting it
+Prepare 2.2.1-NEXT for renamed repository
 </text>
 
 <line
@@ -117,7 +117,7 @@ y="229"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:40 UTC
+2026-11-30 02:15 UTC
 </text>
 
 <text
@@ -127,7 +127,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
@@ -136,7 +136,7 @@ y="250"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Turn reverse control off by default while its ...
+Align Android UI tests with home state
 </text>
 
 <line
@@ -158,7 +158,7 @@ y="286"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:35 UTC
+2026-11-30 02:10 UTC
 </text>
 
 <text
@@ -168,7 +168,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
@@ -177,7 +177,7 @@ y="307"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Keep D-Bus off the UI thread so the picture do...
+Initial public release
 </text>
 
 <line
@@ -199,7 +199,7 @@ y="343"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:27 UTC
+2026-09-05 14:48 UTC
 </text>
 
 <text
@@ -218,7 +218,7 @@ y="364"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Drive the iPad from the preview window&apos;s mouse...
+Survey the frontend port before starting it
 </text>
 
 <line
@@ -240,7 +240,7 @@ y="400"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:16 UTC
+2026-09-05 14:40 UTC
 </text>
 
 <text
@@ -259,7 +259,7 @@ y="421"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Move the pointer on the iPad
+Turn reverse control off by default while its ...
 </text>
 
 <line
@@ -281,7 +281,7 @@ y="457"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:02 UTC
+2026-09-05 14:35 UTC
 </text>
 
 <text
@@ -300,7 +300,7 @@ y="478"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Send HID reports to the paired iPad
+Keep D-Bus off the UI thread so the picture do...
 </text>
 
 <line
@@ -322,7 +322,7 @@ y="514"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 13:38 UTC
+2026-09-05 14:27 UTC
 </text>
 
 <text
@@ -341,7 +341,7 @@ y="535"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Publish the desktop as a BLE HID peripheral th...
+Drive the iPad from the preview window&apos;s mouse...
 </text>
 
 <line
@@ -363,7 +363,7 @@ y="571"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 13:16 UTC
+2026-09-05 14:16 UTC
 </text>
 
 <text
@@ -382,7 +382,7 @@ y="592"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Prove reverse control is feasible through Blue...
+Move the pointer on the iPad
 </text>
 
 <line
@@ -527,6 +527,35 @@ fill="#58a6ff">
 5
 </text>
 
+<text
+x="528"
+y="364"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+fill="#8b949e">
+05
+</text>
+
+<text
+x="555"
+y="364"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#f0f6fc">
+SuMyOWW212-NEXT
+</text>
+
+<text
+x="710"
+y="364"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+text-anchor="end"
+fill="#58a6ff">
+3
+</text>
+
 <line
 x1="528"
 y1="455"
@@ -550,7 +579,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 text-anchor="end"
 fill="#f0f6fc">
-5
+6
 </text>
 
 <text
@@ -569,7 +598,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 text-anchor="end"
 fill="#f0f6fc">
-4
+5
 </text>
 
 <text
@@ -588,7 +617,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 text-anchor="end"
 fill="#f0f6fc">
-114
+117
 </text>
 
 <text
@@ -607,7 +636,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 text-anchor="end"
 fill="#f0f6fc">
-2026-11-29 07:39 UTC
+2026-11-30 08:38 UTC
 </text>
 
 <text
