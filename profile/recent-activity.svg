@@ -76,7 +76,7 @@ y="172"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-11-30 05:03 UTC
+2026-12-02 11:41 UTC
 </text>
 
 <text
@@ -95,7 +95,7 @@ y="193"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Prepare 2.2.1-NEXT for renamed repository
+chore: ignore .tools and dist build directories
 </text>
 
 <line
@@ -117,7 +117,7 @@ y="229"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-11-30 02:15 UTC
+2026-12-02 11:36 UTC
 </text>
 
 <text
@@ -136,7 +136,7 @@ y="250"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Align Android UI tests with home state
+fix(ui): use correct onItemSelected parameter ...
 </text>
 
 <line
@@ -158,7 +158,7 @@ y="286"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-11-30 02:10 UTC
+2026-12-02 11:34 UTC
 </text>
 
 <text
@@ -177,7 +177,7 @@ y="307"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Initial public release
+fix(build): add gradlePluginPortal repository ...
 </text>
 
 <line
@@ -199,7 +199,7 @@ y="343"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:48 UTC
+2026-12-02 11:25 UTC
 </text>
 
 <text
@@ -209,7 +209,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
@@ -218,7 +218,7 @@ y="364"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Survey the frontend port before starting it
+ci: allow preview android-37 sdk and configure...
 </text>
 
 <line
@@ -240,7 +240,7 @@ y="400"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:40 UTC
+2026-12-02 11:24 UTC
 </text>
 
 <text
@@ -250,7 +250,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
@@ -259,7 +259,7 @@ y="421"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Turn reverse control off by default while its ...
+ci: fix Android SDK setup on GitHub Actions ru...
 </text>
 
 <line
@@ -281,7 +281,7 @@ y="457"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:35 UTC
+2026-12-02 10:13 UTC
 </text>
 
 <text
@@ -291,7 +291,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
@@ -300,7 +300,7 @@ y="478"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Keep D-Bus off the UI thread so the picture do...
+ci: add GitHub Actions workflow for automatic ...
 </text>
 
 <line
@@ -322,7 +322,7 @@ y="514"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:27 UTC
+2026-12-02 10:12 UTC
 </text>
 
 <text
@@ -332,7 +332,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
@@ -341,7 +341,7 @@ y="535"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Drive the iPad from the preview window&apos;s mouse...
+chore: bump version to 2.2.2-NEXT (122)
 </text>
 
 <line
@@ -363,7 +363,7 @@ y="571"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05 14:16 UTC
+2026-12-02 10:12 UTC
 </text>
 
 <text
@@ -373,7 +373,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
@@ -382,7 +382,7 @@ y="592"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Move the pointer on the iPad
+test(root): add unit tests for RootStatus and ...
 </text>
 
 <line
@@ -514,7 +514,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#f0f6fc">
-Action-TWRP-Bu...
+SuMyOWW212-NEXT
 </text>
 
 <text
@@ -524,7 +524,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 text-anchor="end"
 fill="#58a6ff">
-5
+15
 </text>
 
 <text
@@ -543,7 +543,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#f0f6fc">
-SuMyOWW212-NEXT
+Action-TWRP-Bu...
 </text>
 
 <text
@@ -553,7 +553,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 text-anchor="end"
 fill="#58a6ff">
-3
+5
 </text>
 
 <line
@@ -617,7 +617,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 text-anchor="end"
 fill="#f0f6fc">
-117
+129
 </text>
 
 <text
@@ -636,7 +636,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 text-anchor="end"
 fill="#f0f6fc">
-2026-12-01 16:14 UTC
+2026-12-02 21:41 UTC
 </text>
 
 <text

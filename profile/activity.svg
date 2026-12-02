@@ -47,7 +47,7 @@ fill="#c9d1d9">
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="17"
 fill="#c9d1d9">
-08-12  ░  ░  ░  ░  ░  ░  ▒
+08-12  ░  ░  ▒  ░  ░  ░  ▒
 </text>
 
 <text x="40" y="274"
@@ -85,7 +85,7 @@ COMMITS
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="13"
 fill="#f0f6fc">
-92
+104
 </text>
 
 <text x="240" y="438"

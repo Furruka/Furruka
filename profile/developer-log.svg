@@ -1,8 +1,8 @@
 <svg
 xmlns="http://www.w3.org/2000/svg"
 width="100%"
-height="919"
-viewBox="0 0 760 919"
+height="991"
+viewBox="0 0 760 991"
 preserveAspectRatio="xMidYMid meet">
 
 <rect
@@ -43,7 +43,7 @@ stroke="#30363d"/>
 x="28"
 y="106"
 width="704"
-height="758"
+height="830"
 rx="10"
 fill="#161b22"
 stroke="#30363d"/>
@@ -70,7 +70,7 @@ y="178"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-11-30
+2026-12-02
 </text>
 
 <text
@@ -90,7 +90,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#8b949e">
-[GENERAL]
+[TOOLING]
 </text>
 
 <text
@@ -99,7 +99,7 @@ y="200"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Prepare 2.2.1-NEXT for renamed repository
+chore: ignore .tools and dist build directories
 </text>
 
 <line
@@ -121,7 +121,7 @@ y="240"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-11-30
+2026-12-02
 </text>
 
 <text
@@ -141,7 +141,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#8b949e">
-[ANDROID]
+[GENERAL]
 </text>
 
 <text
@@ -150,34 +150,43 @@ y="262"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Align Android UI tests with home state
+fix(ui): use correct onItemSelected parameter name in
+</text>
+
+<text
+x="162"
+y="280"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+SettingsMaterial
 </text>
 
 <line
 x1="50"
-y1="280"
+y1="298"
 x2="710"
-y2="280"
+y2="298"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="298"
+cy="316"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="302"
+y="320"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-11-30
+2026-12-02
 </text>
 
 <text
 x="162"
-y="302"
+y="320"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -187,7 +196,7 @@ SuMyOWW212-NEXT
 
 <text
 x="70"
-y="324"
+y="342"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -197,219 +206,57 @@ fill="#8b949e">
 
 <text
 x="162"
-y="324"
+y="342"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Initial public release
+fix(build): add gradlePluginPortal repository to
+</text>
+
+<text
+x="162"
+y="360"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+pluginManagement
 </text>
 
 <line
 x1="50"
-y1="342"
+y1="378"
 x2="710"
-y2="342"
+y2="378"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="360"
+cy="396"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="364"
+y="400"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05
+2026-12-02
 </text>
 
 <text
 x="162"
-y="364"
+y="400"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
 x="70"
-y="386"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#8b949e">
-[GENERAL]
-</text>
-
-<text
-x="162"
-y="386"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-Survey the frontend port before starting it
-</text>
-
-<line
-x1="50"
-y1="404"
-x2="710"
-y2="404"
-stroke="#30363d"/>
-
-<circle
-cx="55"
-cy="422"
-r="4"
-fill="#3fb950"/>
-
-<text
-x="70"
-y="426"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-fill="#8b949e">
-2026-09-05
-</text>
-
-<text
-x="162"
-y="426"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#58a6ff">
-iPhoneMirror
-</text>
-
-<text
-x="70"
-y="448"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#8b949e">
-[GENERAL]
-</text>
-
-<text
-x="162"
-y="448"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-Turn reverse control off by default while its freeze is
-</text>
-
-<text
-x="162"
-y="466"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-unresolved
-</text>
-
-<line
-x1="50"
-y1="484"
-x2="710"
-y2="484"
-stroke="#30363d"/>
-
-<circle
-cx="55"
-cy="502"
-r="4"
-fill="#3fb950"/>
-
-<text
-x="70"
-y="506"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-fill="#8b949e">
-2026-09-05
-</text>
-
-<text
-x="162"
-y="506"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#58a6ff">
-iPhoneMirror
-</text>
-
-<text
-x="70"
-y="528"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#8b949e">
-[GENERAL]
-</text>
-
-<text
-x="162"
-y="528"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-Keep D-Bus off the UI thread so the picture does not
-</text>
-
-<text
-x="162"
-y="546"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-freeze
-</text>
-
-<line
-x1="50"
-y1="564"
-x2="710"
-y2="564"
-stroke="#30363d"/>
-
-<circle
-cx="55"
-cy="582"
-r="4"
-fill="#3fb950"/>
-
-<text
-x="70"
-y="586"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-fill="#8b949e">
-2026-09-05
-</text>
-
-<text
-x="162"
-y="586"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#58a6ff">
-iPhoneMirror
-</text>
-
-<text
-x="70"
-y="608"
+y="422"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -419,57 +266,168 @@ fill="#8b949e">
 
 <text
 x="162"
-y="608"
+y="422"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Drive the iPad from the preview window&apos;s mouse and
+ci: allow preview android-37 sdk and configure build
 </text>
 
 <text
 x="162"
-y="626"
+y="440"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-keyboard
+keystore
 </text>
 
 <line
 x1="50"
-y1="644"
+y1="458"
 x2="710"
-y2="644"
+y2="458"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="662"
+cy="476"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="666"
+y="480"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05
+2026-12-02
 </text>
 
 <text
 x="162"
-y="666"
+y="480"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
 x="70"
-y="688"
+y="502"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#8b949e">
+[ANDROID]
+</text>
+
+<text
+x="162"
+y="502"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+ci: fix Android SDK setup on GitHub Actions runner
+</text>
+
+<line
+x1="50"
+y1="520"
+x2="710"
+y2="520"
+stroke="#30363d"/>
+
+<circle
+cx="55"
+cy="538"
+r="4"
+fill="#3fb950"/>
+
+<text
+x="70"
+y="542"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+fill="#8b949e">
+2026-12-02
+</text>
+
+<text
+x="162"
+y="542"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#58a6ff">
+SuMyOWW212-NEXT
+</text>
+
+<text
+x="70"
+y="564"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#8b949e">
+[TOOLING]
+</text>
+
+<text
+x="162"
+y="564"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+ci: add GitHub Actions workflow for automatic release
+</text>
+
+<text
+x="162"
+y="582"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+builds
+</text>
+
+<line
+x1="50"
+y1="600"
+x2="710"
+y2="600"
+stroke="#30363d"/>
+
+<circle
+cx="55"
+cy="618"
+r="4"
+fill="#3fb950"/>
+
+<text
+x="70"
+y="622"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+fill="#8b949e">
+2026-12-02
+</text>
+
+<text
+x="162"
+y="622"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#58a6ff">
+SuMyOWW212-NEXT
+</text>
+
+<text
+x="70"
+y="644"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -479,48 +437,48 @@ fill="#8b949e">
 
 <text
 x="162"
-y="688"
+y="644"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Move the pointer on the iPad
+chore: bump version to 2.2.2-NEXT (122)
 </text>
 
 <line
 x1="50"
-y1="706"
+y1="662"
 x2="710"
-y2="706"
+y2="662"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="724"
+cy="680"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="728"
+y="684"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05
+2026-12-02
 </text>
 
 <text
 x="162"
-y="728"
+y="684"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
 x="70"
-y="750"
+y="706"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -530,78 +488,156 @@ fill="#8b949e">
 
 <text
 x="162"
-y="750"
+y="706"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Send HID reports to the paired iPad
+test(root): add unit tests for RootStatus and
+</text>
+
+<text
+x="162"
+y="724"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+AppGrantStore
 </text>
 
 <line
 x1="50"
-y1="768"
+y1="742"
 x2="710"
-y2="768"
+y2="742"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="786"
+cy="760"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="790"
+y="764"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-09-05
+2026-12-02
 </text>
 
 <text
 x="162"
-y="790"
+y="764"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-iPhoneMirror
+SuMyOWW212-NEXT
 </text>
 
 <text
 x="70"
-y="812"
+y="786"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#8b949e">
-[DESKTOP]
+[ANDROID]
 </text>
 
 <text
 x="162"
-y="812"
+y="786"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-Publish the desktop as a BLE HID peripheral through BlueZ
+feat(ui): add haptic feedback for root escalation, su
+</text>
+
+<text
+x="162"
+y="804"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+prompt, and grant toggles
 </text>
 
 <line
 x1="50"
-y1="830"
+y1="822"
 x2="710"
-y2="830"
+y2="822"
+stroke="#30363d"/>
+
+<circle
+cx="55"
+cy="840"
+r="4"
+fill="#3fb950"/>
+
+<text
+x="70"
+y="844"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+fill="#8b949e">
+2026-12-02
+</text>
+
+<text
+x="162"
+y="844"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#58a6ff">
+SuMyOWW212-NEXT
+</text>
+
+<text
+x="70"
+y="866"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#8b949e">
+[ANDROID]
+</text>
+
+<text
+x="162"
+y="866"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+feat(superuser): bind UID with package name, add audit
+</text>
+
+<text
+x="162"
+y="884"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+logs and FileObserver prompt listener
+</text>
+
+<line
+x1="50"
+y1="902"
+x2="710"
+y2="902"
 stroke="#30363d"/>
 
 <text
 x="50"
-y="896"
+y="968"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 fill="#8b949e">
-UPDATED 2026-12-01 16:14 UTC · GENERATED BY GITHUB ACTIONS
+UPDATED 2026-12-02 21:41 UTC · GENERATED BY GITHUB ACTIONS
 </text>
 
 </svg>
