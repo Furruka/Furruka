@@ -1,8 +1,8 @@
 <svg
 xmlns="http://www.w3.org/2000/svg"
 width="100%"
-height="991"
-viewBox="0 0 760 991"
+height="955"
+viewBox="0 0 760 955"
 preserveAspectRatio="xMidYMid meet">
 
 <rect
@@ -43,7 +43,7 @@ stroke="#30363d"/>
 x="28"
 y="106"
 width="704"
-height="830"
+height="794"
 rx="10"
 fill="#161b22"
 stroke="#30363d"/>
@@ -70,7 +70,7 @@ y="178"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02
+2026-12-05
 </text>
 
 <text
@@ -90,7 +90,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#8b949e">
-[TOOLING]
+[ANDROID]
 </text>
 
 <text
@@ -99,7 +99,7 @@ y="200"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-chore: ignore .tools and dist build directories
+fix(ci): install the correct Android 37.0 SDK package
 </text>
 
 <line
@@ -121,7 +121,7 @@ y="240"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02
+2026-12-05
 </text>
 
 <text
@@ -141,7 +141,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#8b949e">
-[GENERAL]
+[TOOLING]
 </text>
 
 <text
@@ -150,12 +150,114 @@ y="262"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
+fix: safeguard activation and release 2.2.3-NEXT
+</text>
+
+<line
+x1="50"
+y1="280"
+x2="710"
+y2="280"
+stroke="#30363d"/>
+
+<circle
+cx="55"
+cy="298"
+r="4"
+fill="#3fb950"/>
+
+<text
+x="70"
+y="302"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+fill="#8b949e">
+2026-12-02
+</text>
+
+<text
+x="162"
+y="302"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#58a6ff">
+SuMyOWW212-NEXT
+</text>
+
+<text
+x="70"
+y="324"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#8b949e">
+[TOOLING]
+</text>
+
+<text
+x="162"
+y="324"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+chore: ignore .tools and dist build directories
+</text>
+
+<line
+x1="50"
+y1="342"
+x2="710"
+y2="342"
+stroke="#30363d"/>
+
+<circle
+cx="55"
+cy="360"
+r="4"
+fill="#3fb950"/>
+
+<text
+x="70"
+y="364"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+fill="#8b949e">
+2026-12-02
+</text>
+
+<text
+x="162"
+y="364"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#58a6ff">
+SuMyOWW212-NEXT
+</text>
+
+<text
+x="70"
+y="386"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#8b949e">
+[GENERAL]
+</text>
+
+<text
+x="162"
+y="386"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
 fix(ui): use correct onItemSelected parameter name in
 </text>
 
 <text
 x="162"
-y="280"
+y="404"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -164,20 +266,20 @@ SettingsMaterial
 
 <line
 x1="50"
-y1="298"
+y1="422"
 x2="710"
-y2="298"
+y2="422"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="316"
+cy="440"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="320"
+y="444"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
@@ -186,7 +288,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="320"
+y="444"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -196,7 +298,7 @@ SuMyOWW212-NEXT
 
 <text
 x="70"
-y="342"
+y="466"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -206,7 +308,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="342"
+y="466"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -215,7 +317,7 @@ fix(build): add gradlePluginPortal repository to
 
 <text
 x="162"
-y="360"
+y="484"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -224,20 +326,20 @@ pluginManagement
 
 <line
 x1="50"
-y1="378"
+y1="502"
 x2="710"
-y2="378"
+y2="502"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="396"
+cy="520"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="400"
+y="524"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
@@ -246,7 +348,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="400"
+y="524"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -256,7 +358,7 @@ SuMyOWW212-NEXT
 
 <text
 x="70"
-y="422"
+y="546"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -266,7 +368,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="422"
+y="546"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -275,7 +377,7 @@ ci: allow preview android-37 sdk and configure build
 
 <text
 x="162"
-y="440"
+y="564"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -284,20 +386,20 @@ keystore
 
 <line
 x1="50"
-y1="458"
+y1="582"
 x2="710"
-y2="458"
+y2="582"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="476"
+cy="600"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="480"
+y="604"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
@@ -306,7 +408,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="480"
+y="604"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -316,7 +418,7 @@ SuMyOWW212-NEXT
 
 <text
 x="70"
-y="502"
+y="626"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -326,7 +428,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="502"
+y="626"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -335,20 +437,20 @@ ci: fix Android SDK setup on GitHub Actions runner
 
 <line
 x1="50"
-y1="520"
+y1="644"
 x2="710"
-y2="520"
+y2="644"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="538"
+cy="662"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="542"
+y="666"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
@@ -357,7 +459,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="542"
+y="666"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -367,7 +469,7 @@ SuMyOWW212-NEXT
 
 <text
 x="70"
-y="564"
+y="688"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -377,7 +479,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="564"
+y="688"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -386,7 +488,7 @@ ci: add GitHub Actions workflow for automatic release
 
 <text
 x="162"
-y="582"
+y="706"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -395,20 +497,20 @@ builds
 
 <line
 x1="50"
-y1="600"
+y1="724"
 x2="710"
-y2="600"
+y2="724"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="618"
+cy="742"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="622"
+y="746"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
@@ -417,7 +519,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="622"
+y="746"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -427,7 +529,7 @@ SuMyOWW212-NEXT
 
 <text
 x="70"
-y="644"
+y="768"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -437,7 +539,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="644"
+y="768"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -446,20 +548,20 @@ chore: bump version to 2.2.2-NEXT (122)
 
 <line
 x1="50"
-y1="662"
+y1="786"
 x2="710"
-y2="662"
+y2="786"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="680"
+cy="804"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="684"
+y="808"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
@@ -468,7 +570,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="684"
+y="808"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -478,7 +580,7 @@ SuMyOWW212-NEXT
 
 <text
 x="70"
-y="706"
+y="830"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -488,7 +590,7 @@ fill="#8b949e">
 
 <text
 x="162"
-y="706"
+y="830"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -497,7 +599,7 @@ test(root): add unit tests for RootStatus and
 
 <text
 x="162"
-y="724"
+y="848"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
@@ -506,138 +608,18 @@ AppGrantStore
 
 <line
 x1="50"
-y1="742"
+y1="866"
 x2="710"
-y2="742"
-stroke="#30363d"/>
-
-<circle
-cx="55"
-cy="760"
-r="4"
-fill="#3fb950"/>
-
-<text
-x="70"
-y="764"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-fill="#8b949e">
-2026-12-02
-</text>
-
-<text
-x="162"
-y="764"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#58a6ff">
-SuMyOWW212-NEXT
-</text>
-
-<text
-x="70"
-y="786"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#8b949e">
-[ANDROID]
-</text>
-
-<text
-x="162"
-y="786"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-feat(ui): add haptic feedback for root escalation, su
-</text>
-
-<text
-x="162"
-y="804"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-prompt, and grant toggles
-</text>
-
-<line
-x1="50"
-y1="822"
-x2="710"
-y2="822"
-stroke="#30363d"/>
-
-<circle
-cx="55"
-cy="840"
-r="4"
-fill="#3fb950"/>
-
-<text
-x="70"
-y="844"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-fill="#8b949e">
-2026-12-02
-</text>
-
-<text
-x="162"
-y="844"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#58a6ff">
-SuMyOWW212-NEXT
-</text>
-
-<text
-x="70"
-y="866"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#8b949e">
-[ANDROID]
-</text>
-
-<text
-x="162"
-y="866"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-feat(superuser): bind UID with package name, add audit
-</text>
-
-<text
-x="162"
-y="884"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-logs and FileObserver prompt listener
-</text>
-
-<line
-x1="50"
-y1="902"
-x2="710"
-y2="902"
+y2="866"
 stroke="#30363d"/>
 
 <text
 x="50"
-y="968"
+y="932"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 fill="#8b949e">
-UPDATED 2026-12-04 01:11 UTC · GENERATED BY GITHUB ACTIONS
+UPDATED 2026-12-05 07:59 UTC · GENERATED BY GITHUB ACTIONS
 </text>
 
 </svg>
