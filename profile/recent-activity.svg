@@ -76,7 +76,7 @@ y="172"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-05 07:57 UTC
+2026-12-16 15:34 UTC
 </text>
 
 <text
@@ -86,7 +86,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -95,7 +95,7 @@ y="193"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-fix(ci): install the correct Android 37.0 SDK ...
+修复开过热点后 Wi-Fi 无法打开：停止时卸载 AP 模式驱动并由 vendor HAL ...
 </text>
 
 <line
@@ -117,7 +117,7 @@ y="229"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-05 07:53 UTC
+2026-12-15 15:57 UTC
 </text>
 
 <text
@@ -127,7 +127,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -136,7 +136,7 @@ y="250"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-fix: safeguard activation and release 2.2.3-NEXT
+修复内置热点：改配置自动重启、开启中状态与上级页面摘要同步
 </text>
 
 <line
@@ -158,7 +158,7 @@ y="286"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02 11:41 UTC
+2026-12-15 14:24 UTC
 </text>
 
 <text
@@ -168,7 +168,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -177,7 +177,7 @@ y="307"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-chore: ignore .tools and dist build directories
+内置热点引擎接管原生 WLAN 热点页；修复存储空间管理器 ActionBar 空指针
 </text>
 
 <line
@@ -199,7 +199,7 @@ y="343"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02 11:36 UTC
+2026-12-15 10:48 UTC
 </text>
 
 <text
@@ -209,7 +209,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -218,7 +218,7 @@ y="364"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-fix(ui): use correct onItemSelected parameter ...
+热点：原生设置 WLAN 热点行对接 root_hot_point 热点管家
 </text>
 
 <line
@@ -240,7 +240,7 @@ y="400"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02 11:34 UTC
+2026-12-15 07:52 UTC
 </text>
 
 <text
@@ -250,7 +250,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -259,7 +259,7 @@ y="421"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-fix(build): add gradlePluginPortal repository ...
+FuckWLAN: 精确拦截 NetworkMonitor 的无网络自动断开与弹窗
 </text>
 
 <line
@@ -281,7 +281,7 @@ y="457"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02 11:25 UTC
+2026-12-15 06:37 UTC
 </text>
 
 <text
@@ -291,7 +291,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -300,7 +300,7 @@ y="478"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-ci: allow preview android-37 sdk and configure...
+加入 FuckWLAN（离线）：拦截 NetworkStack 无网络断开与 no_inte...
 </text>
 
 <line
@@ -322,7 +322,7 @@ y="514"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02 11:24 UTC
+2026-12-15 06:29 UTC
 </text>
 
 <text
@@ -332,7 +332,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -341,7 +341,7 @@ y="535"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-ci: fix Android SDK setup on GitHub Actions ru...
+A.142: 原生弹窗恢复正常字号，隐藏不支持的 WLAN 热点入口
 </text>
 
 <line
@@ -363,7 +363,7 @@ y="571"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02 10:13 UTC
+2026-12-15 03:08 UTC
 </text>
 
 <text
@@ -373,7 +373,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -382,7 +382,7 @@ y="592"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-ci: add GitHub Actions workflow for automatic ...
+文档：记录中午 Wi-Fi 共享与 FuckTemp 合并测试待办
 </text>
 
 <line
@@ -514,7 +514,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#f0f6fc">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -524,7 +524,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 text-anchor="end"
 fill="#58a6ff">
-17
+18
 </text>
 
 <text
@@ -543,12 +543,41 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#f0f6fc">
-Action-TWRP-Bu...
+SuMyOWW212-NEXT
 </text>
 
 <text
 x="710"
 y="364"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+text-anchor="end"
+fill="#58a6ff">
+17
+</text>
+
+<text
+x="528"
+y="410"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+fill="#8b949e">
+06
+</text>
+
+<text
+x="555"
+y="410"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#f0f6fc">
+Action-TWRP-Bu...
+</text>
+
+<text
+x="710"
+y="410"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 text-anchor="end"
@@ -598,7 +627,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 text-anchor="end"
 fill="#f0f6fc">
-5
+6
 </text>
 
 <text
@@ -617,7 +646,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 text-anchor="end"
 fill="#f0f6fc">
-131
+149
 </text>
 
 <text
@@ -636,7 +665,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 text-anchor="end"
 fill="#f0f6fc">
-2026-12-19 05:24 UTC
+2026-12-20 05:15 UTC
 </text>
 
 <text

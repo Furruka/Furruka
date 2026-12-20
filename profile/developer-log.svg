@@ -1,8 +1,8 @@
 <svg
 xmlns="http://www.w3.org/2000/svg"
 width="100%"
-height="955"
-viewBox="0 0 760 955"
+height="883"
+viewBox="0 0 760 883"
 preserveAspectRatio="xMidYMid meet">
 
 <rect
@@ -43,7 +43,7 @@ stroke="#30363d"/>
 x="28"
 y="106"
 width="704"
-height="794"
+height="722"
 rx="10"
 fill="#161b22"
 stroke="#30363d"/>
@@ -70,7 +70,7 @@ y="178"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-05
+2026-12-16
 </text>
 
 <text
@@ -80,7 +80,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -99,7 +99,7 @@ y="200"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-fix(ci): install the correct Android 37.0 SDK package
+修复开过热点后 Wi-Fi 无法打开：停止时卸载 AP 模式驱动并由 vendor HAL 重载 STA
 </text>
 
 <line
@@ -121,7 +121,7 @@ y="240"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-05
+2026-12-15
 </text>
 
 <text
@@ -131,7 +131,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -141,7 +141,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#8b949e">
-[TOOLING]
+[GENERAL]
 </text>
 
 <text
@@ -150,7 +150,7 @@ y="262"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-fix: safeguard activation and release 2.2.3-NEXT
+修复内置热点：改配置自动重启、开启中状态与上级页面摘要同步
 </text>
 
 <line
@@ -172,7 +172,7 @@ y="302"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02
+2026-12-15
 </text>
 
 <text
@@ -182,7 +182,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -201,7 +201,7 @@ y="324"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-chore: ignore .tools and dist build directories
+内置热点引擎接管原生 WLAN 热点页；修复存储空间管理器 ActionBar 空指针
 </text>
 
 <line
@@ -223,7 +223,7 @@ y="364"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02
+2026-12-15
 </text>
 
 <text
@@ -233,7 +233,7 @@ font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
@@ -252,284 +252,155 @@ y="386"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-fix(ui): use correct onItemSelected parameter name in
-</text>
-
-<text
-x="162"
-y="404"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-SettingsMaterial
+热点：原生设置 WLAN 热点行对接 root_hot_point 热点管家
 </text>
 
 <line
 x1="50"
-y1="422"
+y1="404"
 x2="710"
-y2="422"
+y2="404"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="440"
+cy="422"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="444"
+y="426"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02
+2026-12-15
 </text>
 
 <text
 x="162"
-y="444"
+y="426"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
 x="70"
-y="466"
+y="448"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#8b949e">
-[TOOLING]
+[NETWORKING]
 </text>
 
 <text
 x="162"
-y="466"
+y="448"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-fix(build): add gradlePluginPortal repository to
-</text>
-
-<text
-x="162"
-y="484"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-pluginManagement
+FuckWLAN: 精确拦截 NetworkMonitor 的无网络自动断开与弹窗
 </text>
 
 <line
 x1="50"
-y1="502"
+y1="466"
 x2="710"
-y2="502"
+y2="466"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="520"
+cy="484"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="524"
+y="488"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02
+2026-12-15
 </text>
 
 <text
 x="162"
-y="524"
+y="488"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
 x="70"
-y="546"
+y="510"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#8b949e">
-[ANDROID]
+[NETWORKING]
 </text>
 
 <text
 x="162"
-y="546"
+y="510"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-ci: allow preview android-37 sdk and configure build
+加入 FuckWLAN（离线）：拦截 NetworkStack 无网络断开与 no_internet
 </text>
 
 <text
 x="162"
-y="564"
+y="528"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-keystore
+弹窗；记录真机验证结果
 </text>
 
 <line
 x1="50"
-y1="582"
+y1="546"
 x2="710"
-y2="582"
+y2="546"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="600"
+cy="564"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="604"
+y="568"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02
+2026-12-15
 </text>
 
 <text
 x="162"
-y="604"
+y="568"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
 x="70"
-y="626"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#8b949e">
-[ANDROID]
-</text>
-
-<text
-x="162"
-y="626"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-ci: fix Android SDK setup on GitHub Actions runner
-</text>
-
-<line
-x1="50"
-y1="644"
-x2="710"
-y2="644"
-stroke="#30363d"/>
-
-<circle
-cx="55"
-cy="662"
-r="4"
-fill="#3fb950"/>
-
-<text
-x="70"
-y="666"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-fill="#8b949e">
-2026-12-02
-</text>
-
-<text
-x="162"
-y="666"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#58a6ff">
-SuMyOWW212-NEXT
-</text>
-
-<text
-x="70"
-y="688"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#8b949e">
-[TOOLING]
-</text>
-
-<text
-x="162"
-y="688"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-ci: add GitHub Actions workflow for automatic release
-</text>
-
-<text
-x="162"
-y="706"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-builds
-</text>
-
-<line
-x1="50"
-y1="724"
-x2="710"
-y2="724"
-stroke="#30363d"/>
-
-<circle
-cx="55"
-cy="742"
-r="4"
-fill="#3fb950"/>
-
-<text
-x="70"
-y="746"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-fill="#8b949e">
-2026-12-02
-</text>
-
-<text
-x="162"
-y="746"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="10"
-font-weight="700"
-fill="#58a6ff">
-SuMyOWW212-NEXT
-</text>
-
-<text
-x="70"
-y="768"
+y="590"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -539,48 +410,48 @@ fill="#8b949e">
 
 <text
 x="162"
-y="768"
+y="590"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-chore: bump version to 2.2.2-NEXT (122)
+A.142: 原生弹窗恢复正常字号，隐藏不支持的 WLAN 热点入口
 </text>
 
 <line
 x1="50"
-y1="786"
+y1="608"
 x2="710"
-y2="786"
+y2="608"
 stroke="#30363d"/>
 
 <circle
 cx="55"
-cy="804"
+cy="626"
 r="4"
 fill="#3fb950"/>
 
 <text
 x="70"
-y="808"
+y="630"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 fill="#8b949e">
-2026-12-02
+2026-12-15
 </text>
 
 <text
 x="162"
-y="808"
+y="630"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
 fill="#58a6ff">
-SuMyOWW212-NEXT
+FixOw
 </text>
 
 <text
 x="70"
-y="830"
+y="652"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="10"
 font-weight="700"
@@ -590,36 +461,129 @@ fill="#8b949e">
 
 <text
 x="162"
-y="830"
+y="652"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="11"
 fill="#f0f6fc">
-test(root): add unit tests for RootStatus and
-</text>
-
-<text
-x="162"
-y="848"
-font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
-font-size="11"
-fill="#f0f6fc">
-AppGrantStore
+文档：记录中午 Wi-Fi 共享与 FuckTemp 合并测试待办
 </text>
 
 <line
 x1="50"
-y1="866"
+y1="670"
 x2="710"
-y2="866"
+y2="670"
+stroke="#30363d"/>
+
+<circle
+cx="55"
+cy="688"
+r="4"
+fill="#3fb950"/>
+
+<text
+x="70"
+y="692"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+fill="#8b949e">
+2026-12-15
+</text>
+
+<text
+x="162"
+y="692"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#58a6ff">
+FixOw
+</text>
+
+<text
+x="70"
+y="714"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#8b949e">
+[GENERAL]
+</text>
+
+<text
+x="162"
+y="714"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+文档：补充 FuckTemp 温度模拟测试步骤（app.manager dumpsys）
+</text>
+
+<line
+x1="50"
+y1="732"
+x2="710"
+y2="732"
+stroke="#30363d"/>
+
+<circle
+cx="55"
+cy="750"
+r="4"
+fill="#3fb950"/>
+
+<text
+x="70"
+y="754"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+fill="#8b949e">
+2026-12-15
+</text>
+
+<text
+x="162"
+y="754"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#58a6ff">
+FixOw
+</text>
+
+<text
+x="70"
+y="776"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="10"
+font-weight="700"
+fill="#8b949e">
+[GENERAL]
+</text>
+
+<text
+x="162"
+y="776"
+font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
+font-size="11"
+fill="#f0f6fc">
+A.142: 加入 FuckTemp，高温保留基带并把弹窗改为通知
+</text>
+
+<line
+x1="50"
+y1="794"
+x2="710"
+y2="794"
 stroke="#30363d"/>
 
 <text
 x="50"
-y="932"
+y="860"
 font-family="JetBrains Mono, DejaVu Sans Mono, monospace"
 font-size="9"
 fill="#8b949e">
-UPDATED 2026-12-19 05:25 UTC · GENERATED BY GITHUB ACTIONS
+UPDATED 2026-12-20 05:15 UTC · GENERATED BY GITHUB ACTIONS
 </text>
 
 </svg>
